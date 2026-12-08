@@ -1,0 +1,18 @@
+FINAL RESULTS
+Train Accuracy:      0.7858
+Validation Accuracy: 0.5776
+Test Accuracy:       0.5932
+
+              precision    recall  f1-score   support
+
+       Angry     0.4960    0.4990    0.4975       491
+     Disgust     0.8571    0.5455    0.6667        55
+        Fear     0.5431    0.3220    0.4043       528
+       Happy     0.7619    0.8225    0.7910       879
+         Sad     0.4477    0.4327    0.4401       594
+    Surprise     0.7796    0.6971    0.7360       416
+     Neutral     0.4859    0.6613    0.5602       626
+
+    accuracy                         0.5932      3589
+   macro avg     0.6245    0.5686    0.5851      3589
+weighted avg     0.5967    0.5932    0.5873      3589

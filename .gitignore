@@ -1,0 +1,9 @@
+CODE/venv/
+CODE/__pycache__/
+CODE/**/*.py[cod]
+CODE/data/fer2013.csv
+CODE/data/train_split.csv
+CODE/data/val_split.csv
+CODE/data/test_split.csv
+DOCUMENTS/
+OUTPUTS/
